@@ -1,17 +1,16 @@
-import { db } from '../mocks/movies';
-import { Genre, Movie } from '../types/movie.type';
+import { db as defaultDb } from '../mocks/movies';
+import { Database, Genre, Movie } from '../types/movie.type';
 
-export class MovieClass {
-    private readonly dbData = db;
-    constructor() {}
+export class MovieApi {
+    constructor(private readonly dbData: Database = defaultDb) {}
     getMovies(): Movie[] {
         return this.dbData.movies;
     }
     getFilters(): Genre[] {
         return this.dbData.genres;
     }
-    getMovieById(id: number): Movie | null {
-        const movie = this.dbData.movies.find((item) => item.id === id);
+    getMovieById(id: number | string): Movie | null {
+        const movie = this.dbData.movies.find((item) => item.id === Number(id));
         if (!movie) return null;
         return movie;
     }
