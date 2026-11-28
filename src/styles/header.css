@@ -1,0 +1,102 @@
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    height: var(--header-height);
+    background: rgba(13, 17, 23, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.header__inner {
+    display: flex;
+    align-items: center;
+    gap: var(--space-6);
+    height: 100%;
+    max-width: var(--container-max);
+    margin: 0 auto;
+    padding: 0 var(--space-4);
+}
+
+/* ─── Логотип ─── */
+.header__logo {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: var(--fs-lg);
+    font-weight: var(--fw-bold);
+    color: var(--color-text);
+    cursor: pointer;
+    border: none;
+    background: none;
+    padding: 0;
+}
+
+.header__logo-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: var(--radius-md);
+    background: var(--color-accent);
+    color: var(--color-text-inverse);
+    font-size: var(--fs-md);
+    font-weight: var(--fw-bold);
+}
+
+.header__logo-text {
+    letter-spacing: -0.02em;
+}
+
+/* ─── Навигация ─── */
+.header__nav {
+    display: flex;
+    align-items: center;
+    gap: var(--space-1);
+    margin-left: auto;
+}
+
+/* ─── Поиск (задел на будущее) ─── */
+.header__search {
+    flex: 0 1 280px;
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    height: 36px;
+    padding: 0 var(--space-3);
+    background: var(--color-bg-elevated);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    transition: border-color var(--transition-fast);
+}
+
+.header__search:focus-within {
+    border-color: var(--color-accent);
+}
+
+.header__search input {
+    flex: 1;
+    min-width: 0;
+    background: none;
+    border: none;
+    outline: none;
+    color: var(--color-text);
+    font-size: var(--fs-sm);
+}
+
+.header__search input::placeholder {
+    color: var(--color-text-muted);
+}
+
+/* ─── Мобильная адаптация ─── */
+@media (max-width: 640px) {
+    .header__search {
+        display: none;
+    }
+
+    .header__logo-text {
+        display: none;
+    }
+}
