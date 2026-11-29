@@ -52,13 +52,34 @@ export const renderMoviesPage = (router: Router) => {
 
     const filtersEl = el('div', { class: 'filters' }, genresEl, ratingSelect);
 
+    const createEmptyPoster = (): HTMLElement =>
+        el('div', { class: 'movie-card__poster movie-card__poster--empty' }, 'Нет постера');
+
+    const createPoster = (movie: Movie): HTMLElement => {
+        if (movie.posterUrl === null) return createEmptyPoster();
+
+        const img = el('img', {
+            class: 'movie-card__poster',
+            src: movie.posterUrl,
+            alt: movie.title,
+            loading: 'lazy',
+        });
+        img.addEventListener('error', () => img.replaceWith(createEmptyPoster()));
+        return img;
+    };
+
     const createCard = (movie: Movie): HTMLElement => {
         const card = el(
             'article',
             { class: 'movie-card' },
-            el('h3', {}, movie.title),
-            el('p', {}, `Год: ${movie.year}`),
-            el('p', {}, `Рейтинг: ${movie.rating}`)
+            createPoster(movie),
+            el(
+                'div',
+                { class: 'movie-card__body' },
+                el('h3', {}, movie.title),
+                el('p', {}, `Год: ${movie.year}`),
+                el('p', { class: 'movie-card__rating' }, `Рейтинг: ${movie.rating}`)
+            )
         );
         card.addEventListener('click', () => router.navigate('movie', { id: movie.id }));
         return card;
