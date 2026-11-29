@@ -13,14 +13,13 @@
 
 /* ─── Постер ─── */
 .movie-page__poster {
-    position: sticky;
-    top: calc(var(--header-height) + var(--space-4));
     border-radius: var(--radius-lg);
     overflow: hidden;
     background: var(--color-bg-elevated);
     border: 1px solid var(--color-border);
     box-shadow: var(--shadow-md);
     aspect-ratio: 2 / 3;
+    max-height: 50vh;
 }
 
 .movie-page__poster img {
