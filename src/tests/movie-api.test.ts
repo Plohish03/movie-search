@@ -108,7 +108,24 @@ describe('MovieApi', () => {
             expect(movieApi.getGenreById(999)).toBeNull();
         });
     });
+    describe('getGenresByIds', () => {
+        it('возвращает жанры по массиву id', () => {
+            const result = movieApi.getGenresByIds([1, 2]);
+            expect(result).toEqual([
+                { id: 1, name: 'Боевик' },
+                { id: 2, name: 'Фантастика' },
+            ]);
+        });
 
+        it('возвращает пустой массив на пустой вход', () => {
+            expect(movieApi.getGenresByIds([])).toEqual([]);
+        });
+
+        it('не дублирует жанры при повторяющихся id', () => {
+            const result = movieApi.getGenresByIds([1, 1, 2]);
+            expect(result).toHaveLength(2);
+        });
+    });
     describe('searchMovie', () => {
         it('находит фильм по точному названию', () => {
             const result = movieApi.searchMovie('Матрица');
