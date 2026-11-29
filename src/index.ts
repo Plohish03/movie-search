@@ -2,6 +2,7 @@ import './styles/tokens.css';
 import './styles/base.css';
 import './styles/components.css';
 import './styles/header.css';
+import './global.css';
 
 import { renderAboutPage } from './ui/pages/about';
 import { renderMoviePage } from './ui/pages/movie';
