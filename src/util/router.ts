@@ -4,7 +4,7 @@ import { el } from './dom';
 
 export class Router {
     private readonly app = document.querySelector<HTMLDivElement>('#app')!;
-    private outlet: HTMLElement = el('main');
+    private outlet: HTMLElement = el('main', { class: 'outlet' });
     private routes = new Map<PageName, (params?: ParamsPage) => HTMLElement>();
 
     constructor() {
