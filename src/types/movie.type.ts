@@ -21,3 +21,8 @@ export interface Database {
     genres: Genre[];
     movies: Movie[];
 }
+
+export interface MovieFilters {
+    genreIds: number[];
+    minRating: number | null;
+}
