@@ -1,0 +1,204 @@
+.about {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-8);
+}
+
+/* ─── Hero ─── */
+.about__hero {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    padding: var(--space-7) 0;
+    max-width: 720px;
+}
+
+.about__title {
+    font-size: var(--fs-3xl);
+    line-height: var(--lh-tight);
+    letter-spacing: -0.02em;
+}
+
+.about__title-accent {
+    color: var(--color-accent);
+}
+
+.about__subtitle {
+    font-size: var(--fs-lg);
+    color: var(--color-text-muted);
+    line-height: var(--lh-normal);
+}
+
+.about__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-2);
+}
+
+/* ─── Секции ─── */
+.about__section-title {
+    font-size: var(--fs-2xl);
+    margin-bottom: var(--space-2);
+}
+
+.about__section-lead {
+    color: var(--color-text-muted);
+    margin-bottom: var(--space-5);
+    max-width: 60ch;
+}
+
+.about__text {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    max-width: 70ch;
+    line-height: var(--lh-normal);
+}
+
+.about__text p {
+    color: var(--color-text);
+}
+
+.about__text strong {
+    color: var(--color-accent);
+    font-weight: var(--fw-medium);
+}
+
+/* ─── Команда ─── */
+.about__team {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: var(--space-4);
+}
+
+.team-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    padding: var(--space-5);
+    background: var(--color-bg-elevated);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    transition:
+        border-color var(--transition-fast),
+        transform var(--transition-fast);
+}
+
+.team-card:hover {
+    border-color: var(--color-accent);
+    transform: translateY(-2px);
+}
+
+.team-card__avatar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    border-radius: var(--radius-full);
+    background: var(--color-accent-soft);
+    color: var(--color-accent);
+    font-size: var(--fs-lg);
+    font-weight: var(--fw-bold);
+    letter-spacing: 0.02em;
+}
+
+.team-card__name {
+    font-size: var(--fs-lg);
+    font-weight: var(--fw-bold);
+}
+
+.team-card__role {
+    font-size: var(--fs-sm);
+    color: var(--color-accent);
+    font-weight: var(--fw-medium);
+}
+
+.team-card__contribution {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+    padding-top: var(--space-3);
+    border-top: 1px solid var(--color-border);
+    margin-top: var(--space-1);
+}
+
+.team-card__contribution-label {
+    font-size: var(--fs-xs);
+    font-weight: var(--fw-bold);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--color-text-muted);
+}
+
+.team-card__contribution-text {
+    font-size: var(--fs-sm);
+    color: var(--color-text);
+    line-height: var(--lh-normal);
+}
+
+.team-card__github {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    align-self: flex-start;
+    padding: var(--space-1) var(--space-3);
+    border-radius: var(--radius-full);
+    background: var(--color-bg-hover);
+    border: 1px solid var(--color-border);
+    color: var(--color-text-muted);
+    font-size: var(--fs-sm);
+    font-family: var(--font-mono);
+    text-decoration: none;
+    transition:
+        color var(--transition-fast),
+        border-color var(--transition-fast),
+        background var(--transition-fast);
+}
+
+.team-card__github:hover {
+    color: var(--color-accent);
+    border-color: var(--color-accent);
+    background: var(--color-accent-soft);
+}
+
+.team-card__github:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+}
+
+.team-card__github-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 16px;
+    height: 16px;
+    font-size: 14px;
+    line-height: 1;
+}
+/* ─── Стек ─── */
+.about__stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+}
+
+.about__stack-item {
+    padding: var(--space-1) var(--space-3);
+    border-radius: var(--radius-full);
+    background: var(--color-bg-elevated);
+    border: 1px solid var(--color-border);
+    font-size: var(--fs-sm);
+    color: var(--color-text-muted);
+    font-family: var(--font-mono);
+}
+
+@media (max-width: 640px) {
+    .about__title {
+        font-size: var(--fs-2xl);
+    }
+    .about__hero {
+        padding: var(--space-5) 0;
+    }
+}

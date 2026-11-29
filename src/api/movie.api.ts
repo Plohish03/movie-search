@@ -19,6 +19,11 @@ export class MovieApi {
         if (!genre) return null;
         return genre;
     }
+    getGenresByIds(ids: number[]): Genre[] {
+        const idSet = new Set(ids);
+        const genres = this.dbData.genres.filter((item) => idSet.has(item.id));
+        return genres;
+    }
     searchMovie(str: string): Movie[] | null {
         const movies = this.dbData.movies.filter((item) => {
             const title = item.title.toLocaleLowerCase();
