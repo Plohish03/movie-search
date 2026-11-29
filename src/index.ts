@@ -2,6 +2,7 @@ import './styles/tokens.css';
 import './styles/base.css';
 import './styles/components.css';
 import './styles/header.css';
+import './styles/movie.css';
 
 import { renderAboutPage } from './ui/pages/about';
 import { renderMoviePage } from './ui/pages/movie';
@@ -13,6 +14,6 @@ const router = new Router();
 router.register('movies', () => renderMoviesPage(router));
 router.register('about', () => renderAboutPage());
 
-router.register('movie', (params) => renderMoviePage(params));
+router.register('movie', (params) => renderMoviePage(router, params));
 
 router.navigate('about');

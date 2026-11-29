@@ -1,0 +1,147 @@
+.movie-page {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: var(--space-7);
+    align-items: start;
+}
+
+@media (max-width: 768px) {
+    .movie-page {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ─── Постер ─── */
+.movie-page__poster {
+    position: sticky;
+    top: calc(var(--header-height) + var(--space-4));
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    background: var(--color-bg-elevated);
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow-md);
+    aspect-ratio: 2 / 3;
+}
+
+.movie-page__poster img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.movie-page__poster-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    color: var(--color-text-muted);
+    font-size: var(--fs-sm);
+    text-align: center;
+    padding: var(--space-4);
+}
+
+/* ─── Контент ─── */
+.movie-page__content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+}
+
+.movie-page__back {
+    align-self: flex-start;
+    margin-bottom: var(--space-2);
+}
+
+.movie-page__title {
+    font-size: var(--fs-3xl);
+    line-height: var(--lh-tight);
+}
+
+.movie-page__year {
+    color: var(--color-text-muted);
+    font-weight: var(--fw-normal);
+    font-size: var(--fs-xl);
+}
+
+.movie-page__tagline {
+    font-style: italic;
+    color: var(--color-text-muted);
+    font-size: var(--fs-lg);
+}
+
+/* ─── Мета-строка ─── */
+.movie-page__meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-3);
+    color: var(--color-text-muted);
+    font-size: var(--fs-sm);
+}
+
+.movie-page__meta-item {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-1);
+}
+
+.movie-page__rating {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-1);
+    padding: var(--space-1) var(--space-2);
+    border-radius: var(--radius-md);
+    background: var(--color-accent-soft);
+    color: var(--color-accent);
+    font-weight: var(--fw-bold);
+    font-size: var(--fs-sm);
+}
+
+.movie-page__genres {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+}
+
+.movie-page__genre {
+    padding: var(--space-1) var(--space-3);
+    border-radius: var(--radius-full);
+    background: var(--color-bg-elevated);
+    border: 1px solid var(--color-border);
+    font-size: var(--fs-xs);
+    color: var(--color-text-muted);
+}
+
+/* ─── Секции ─── */
+.movie-page__section-title {
+    font-size: var(--fs-sm);
+    font-weight: var(--fw-bold);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--color-text-muted);
+    margin-bottom: var(--space-2);
+}
+
+.movie-page__overview {
+    font-size: var(--fs-md);
+    line-height: var(--lh-normal);
+    max-width: 65ch;
+}
+
+.movie-page__cast {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.movie-page__cast li {
+    padding: var(--space-1) var(--space-3);
+    border-radius: var(--radius-full);
+    background: var(--color-bg-elevated);
+    border: 1px solid var(--color-border);
+    font-size: var(--fs-sm);
+}
