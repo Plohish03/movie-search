@@ -5,7 +5,6 @@ import type { Router } from '../../util/router';
 const NAV_ITEMS: { page: PageName; label: string; params?: ParamsPage }[] = [
     { page: 'about', label: 'О нас' },
     { page: 'movies', label: 'Фильмы' },
-    { page: 'movie', label: 'Фильм 1', params: { id: 1 } },
 ];
 
 export function renderHeader(router: Router): HTMLElement {

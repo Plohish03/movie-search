@@ -24,7 +24,7 @@ export function renderMoviePage(router: Router, params?: ParamsPage): HTMLElemen
     }
     const genres = api.getGenresByIds(movie.genreIds);
     const poster = movie.posterUrl
-        ? el('div', { class: 'movie-page__poster' }, el('img', { src: movie.posterUrl, alt: `Постер: ${movie.title}` }))
+        ? el('div', { class: 'movie-page__poster movie-card__poster--empty' }, 'Нет постера')
         : el(
               'div',
               { class: 'movie-page__poster' },
