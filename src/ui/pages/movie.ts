@@ -23,14 +23,10 @@ export function renderMoviePage(router: Router, params?: ParamsPage): HTMLElemen
         return elementNotFound;
     }
     const genres = api.getGenresByIds(movie.genreIds);
-    const poster = movie.posterUrl
-        ? el('div', { class: 'movie-page__poster movie-card__poster--empty' }, 'Нет постера')
-        : el(
-              'div',
-              { class: 'movie-page__poster' },
-              el('div', { class: 'movie-page__poster-placeholder' }, 'Нет постера')
-          );
+
+    const poster = renderPoster(movie.posterUrl, movie.title);
     const content = renderContent(movie, genres, renderBackButton(router));
+
     return el('section', { class: 'movie-page' }, poster, content);
 }
 function renderContent(movie: Movie, genres: Genre[], backButton: HTMLElement): HTMLElement {
@@ -83,6 +79,15 @@ function renderContent(movie: Movie, genres: Genre[], backButton: HTMLElement): 
         castEl
     );
     return content;
+}
+function renderPoster(imgSrc: string | null, alt: string) {
+    const emptyNode = el('div', { class: 'movie-page__poster movie-card__poster--empty' }, 'Нет постера');
+    if (!imgSrc) return emptyNode;
+    const imgNode = el('img', { src: imgSrc, alt: `Постер: ${alt}` });
+    const poster = el('div', { class: 'movie-page__poster' }, imgNode);
+
+    imgNode.addEventListener('error', () => imgNode.replaceWith(emptyNode));
+    return poster;
 }
 function renderBackButton(router: Router): HTMLElement {
     const btn = el('button', { class: 'btn btn--ghost movie-page__back', type: 'button' }, '← Назад к фильмам');
