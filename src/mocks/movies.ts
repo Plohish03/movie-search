@@ -198,7 +198,8 @@ export const db: Database = {
             title: 'Парк Юрского периода',
             tagline: 'Жизнь найдёт дорогу.',
             overview: 'Учёные приезжают на остров с клонированными динозаврами, но система безопасности отказывает.',
-            posterUrl: 'https://picsum.photos/seed/movie14/300/450',
+            posterUrl:
+                'https://thumb.wikimedia.org/wikipedia/ru/thumb/e/e7/Jurassic_Park_poster.jpg/500px-Jurassic_Park_poster.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail',
             year: 1993,
             rating: 8.2,
             runtime: 127,
@@ -211,7 +212,8 @@ export const db: Database = {
             title: 'Назад в будущее',
             tagline: 'Он там, где ты ещё не был.',
             overview: 'Подросток на машине времени попадает в 1955 год и случайно меняет судьбу собственных родителей.',
-            posterUrl: 'https://picsum.photos/seed/movie15/300/450',
+            posterUrl:
+                'https://upload.wikimedia.org/wikipedia/ru/9/90/BTTF_DVD_rus.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled',
             year: 1985,
             rating: 8.5,
             runtime: 116,
@@ -225,7 +227,8 @@ export const db: Database = {
             tagline: 'Однажды в оккупированной Франции…',
             overview:
                 'Отряд американских солдат и юная владелица кинотеатра хотят уничтожить верхушку нацистов во Франции.',
-            posterUrl: 'https://picsum.photos/seed/movie16/300/450',
+            posterUrl:
+                'https://upload.wikimedia.org/wikipedia/ru/c/c3/Inglourious_Basterds_poster.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled',
             year: 2009,
             rating: 8.4,
             runtime: 153,
@@ -239,7 +242,8 @@ export const db: Database = {
             tagline: 'Большой, зелёный и очень смешной.',
             overview:
                 'Ворчливый огр вместе с болтливым ослом отправляется спасать принцессу, чтобы вернуть своё болото.',
-            posterUrl: 'https://picsum.photos/seed/movie17/300/450',
+            posterUrl:
+                'https://thumb.wikimedia.org/wikipedia/ru/thumb/3/39/Shrek.jpg/960px-Shrek.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail',
             year: 2001,
             rating: 7.9,
             runtime: 90,
@@ -252,7 +256,8 @@ export const db: Database = {
             title: 'Король Лев',
             tagline: 'Жизнь — это путешествие.',
             overview: 'Молодой лев, изгнанный из родных земель, вырастает и возвращается, чтобы занять место отца.',
-            posterUrl: 'https://picsum.photos/seed/movie18/300/450',
+            posterUrl:
+                'https://upload.wikimedia.org/wikipedia/ru/6/62/Lion_king_ver1.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled',
             year: 1994,
             rating: 8.5,
             runtime: 88,
@@ -265,7 +270,8 @@ export const db: Database = {
             title: 'Унесённые призраками',
             tagline: 'Мир духов ждёт тебя.',
             overview: 'Девочка попадает в мир духов и работает в банях, чтобы спасти родителей, превращённых в свиней.',
-            posterUrl: 'https://picsum.photos/seed/movie19/300/450',
+            posterUrl:
+                'https://thumb.wikimedia.org/wikipedia/ru/thumb/6/61/Spirited_away.jpg/500px-Spirited_away.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail',
             year: 2001,
             rating: 8.6,
             runtime: 125,
@@ -278,7 +284,8 @@ export const db: Database = {
             title: 'Тайна Коко',
             tagline: 'Никто не забыт, пока о нём помнят.',
             overview: 'Мальчик, мечтающий о музыке, попадает в Страну мёртвых и узнаёт семейную тайну.',
-            posterUrl: 'https://picsum.photos/seed/movie20/300/450',
+            posterUrl:
+                'https://upload.wikimedia.org/wikipedia/ru/d/d7/Coco_%282017_film%29_logo.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled',
             year: 2017,
             rating: 8.4,
             runtime: 105,
@@ -291,7 +298,8 @@ export const db: Database = {
             title: 'Мальчишник в Вегасе',
             tagline: 'Что происходит в Вегасе, остаётся в Вегасе.',
             overview: 'Трое друзей просыпаются после гулянки в Лас-Вегасе и пытаются найти пропавшего жениха.',
-            posterUrl: 'https://picsum.photos/seed/movie21/300/450',
+            posterUrl:
+                'https://upload.wikimedia.org/wikipedia/ru/c/cd/The_Hangover.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled',
             year: 2009,
             rating: 7.7,
             runtime: 100,
@@ -305,7 +313,8 @@ export const db: Database = {
             tagline: 'Когда родители забыли тебя дома…',
             overview:
                 'Мальчика забывают дома перед Рождеством, и ему приходится в одиночку отбиваться от двух грабителей.',
-            posterUrl: 'https://picsum.photos/seed/movie22/300/450',
+            posterUrl:
+                'https://thumb.wikimedia.org/wikipedia/ru/thumb/0/03/Home_Alone_dvd_rus.jpg/960px-Home_Alone_dvd_rus.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail',
             year: 1990,
             rating: 7.7,
             runtime: 103,
@@ -318,7 +327,8 @@ export const db: Database = {
             title: 'Достать ножи',
             tagline: 'Каждый — подозреваемый.',
             overview: 'Частный детектив расследует смерть богатого писателя, и подозрения падают на всю его семью.',
-            posterUrl: 'https://picsum.photos/seed/movie23/300/450',
+            posterUrl:
+                'https://thumb.wikimedia.org/wikipedia/ru/thumb/8/83/Knives_Out_%28film%29.jpg/500px-Knives_Out_%28film%29.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail',
             year: 2019,
             rating: 7.9,
             runtime: 130,
@@ -331,7 +341,8 @@ export const db: Database = {
             title: 'Джокер',
             tagline: 'Комик, который смеётся последним.',
             overview: 'Неудачливый комик в Готэме постепенно превращается в символ хаоса и протеста.',
-            posterUrl: 'https://picsum.photos/seed/movie24/300/450',
+            posterUrl:
+                'https://thumb.wikimedia.org/wikipedia/ru/thumb/6/6f/%D0%94%D0%B6%D0%BE%D0%BA%D0%B5%D1%80_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC_%D0%A2%D0%BE%D0%B4%D0%B4%D0%B0_%D0%A4%D0%B8%D0%BB%D0%BB%D0%B8%D0%BF%D1%81%D0%B0%29.jpg/500px-%D0%94%D0%B6%D0%BE%D0%BA%D0%B5%D1%80_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC_%D0%A2%D0%BE%D0%B4%D0%B4%D0%B0_%D0%A4%D0%B8%D0%BB%D0%BB%D0%B8%D0%BF%D1%81%D0%B0%29.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail',
             year: 2019,
             rating: 8.4,
             runtime: 122,
@@ -345,7 +356,8 @@ export const db: Database = {
             tagline: 'Семья — это всё.',
             overview:
                 'Бедная семья по очереди устраивается на работу в дом богатых и всё сильнее входит в чужую жизнь.',
-            posterUrl: 'https://picsum.photos/seed/movie25/300/450',
+            posterUrl:
+                'https://upload.wikimedia.org/wikipedia/ru/7/77/%D0%A4%D0%B8%D0%BB%D1%8C%D0%BC_%D0%9F%D0%B0%D1%80%D0%B0%D0%B7%D0%B8%D1%82%D1%8B_%28Gisaengchung%29.png?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled',
             year: 2019,
             rating: 8.5,
             runtime: 132,
@@ -359,7 +371,8 @@ export const db: Database = {
             tagline: 'Страх — убийца разума.',
             overview:
                 'Наследник знатного рода отправляется на пустынную планету, где добывают самый ценный ресурс во вселенной.',
-            posterUrl: 'https://picsum.photos/seed/movie26/300/450',
+            posterUrl:
+                'https://thumb.wikimedia.org/wikipedia/ru/thumb/f/f1/%D0%94%D1%8E%D0%BD%D0%B0_%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%BE%D1%81%D1%82%D0%B5%D1%80.jpg/500px-%D0%94%D1%8E%D0%BD%D0%B0_%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%BE%D1%81%D1%82%D0%B5%D1%80.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail',
             year: 2021,
             rating: 8.0,
             runtime: 155,
@@ -372,7 +385,8 @@ export const db: Database = {
             title: 'Безумный Макс: Дорога ярости',
             tagline: 'Что за безумный день!',
             overview: 'Беглецы пытаются уйти от тирана по пустошам постапокалиптического мира.',
-            posterUrl: 'https://picsum.photos/seed/movie27/300/450',
+            posterUrl:
+                'https://upload.wikimedia.org/wikipedia/ru/6/6e/Mad_Max_Fury_Road.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled',
             year: 2015,
             rating: 8.1,
             runtime: 120,
@@ -385,7 +399,8 @@ export const db: Database = {
             title: 'Джон Уик',
             tagline: 'Не трогай его собаку.',
             overview: 'Бывший киллер возвращается к прежней жизни, чтобы отомстить тем, кто лишил его самого дорогого.',
-            posterUrl: 'https://picsum.photos/seed/movie28/300/450',
+            posterUrl:
+                'https://thumb.wikimedia.org/wikipedia/ru/thumb/3/33/John_Wick.jpg/500px-John_Wick.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail',
             year: 2014,
             rating: 7.4,
             runtime: 101,
@@ -398,7 +413,8 @@ export const db: Database = {
             title: 'Остров проклятых',
             tagline: 'Кто здесь сумасшедший?',
             overview: 'Маршал расследует исчезновение пациентки психиатрической лечебницы на изолированном острове.',
-            posterUrl: 'https://picsum.photos/seed/movie29/300/450',
+            posterUrl:
+                'https://upload.wikimedia.org/wikipedia/ru/2/22/Kinopoisk.ru-Shutter-Island-1094940.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled',
             year: 2010,
             rating: 8.2,
             runtime: 138,
@@ -412,7 +428,8 @@ export const db: Database = {
             tagline: 'Чтобы поймать убийцу, нужен другой убийца.',
             overview:
                 'Молодая сотрудница ФБР обращается за помощью к заключённому психиатру-каннибалу, чтобы поймать маньяка.',
-            posterUrl: 'https://picsum.photos/seed/movie30/300/450',
+            posterUrl:
+                'https://upload.wikimedia.org/wikipedia/ru/9/95/The_Silence_Of_The_Lambs.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled',
             year: 1991,
             rating: 8.6,
             runtime: 118,
@@ -425,7 +442,8 @@ export const db: Database = {
             title: 'Престиж',
             tagline: 'Ты наблюдаешь внимательно?',
             overview: 'Два фокусника соперничают друг с другом и идут на всё, чтобы создать лучший трюк.',
-            posterUrl: 'https://picsum.photos/seed/movie31/300/450',
+            posterUrl:
+                'https://upload.wikimedia.org/wikipedia/ru/a/a0/Prestige10.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled',
             year: 2006,
             rating: 8.5,
             runtime: 130,
@@ -438,7 +456,8 @@ export const db: Database = {
             title: 'Зелёная миля',
             tagline: 'Чудо случается.',
             overview: 'Охранник тюрьмы для смертников замечает, что у одного из заключённых есть необычный дар.',
-            posterUrl: 'https://picsum.photos/seed/movie32/300/450',
+            posterUrl:
+                'https://upload.wikimedia.org/wikipedia/ru/b/b0/Green_mile_film.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled',
             year: 1999,
             rating: 8.6,
             runtime: 189,
@@ -452,7 +471,8 @@ export const db: Database = {
             tagline: 'Кто спасёт одну жизнь — спасёт целый мир.',
             overview:
                 'Немецкий предприниматель во время войны спасает от гибели сотни евреев, давая им работу на своей фабрике.',
-            posterUrl: 'https://picsum.photos/seed/movie33/300/450',
+            posterUrl:
+                'https://upload.wikimedia.org/wikipedia/ru/3/38/Schindler%27s_List_movie.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled',
             year: 1993,
             rating: 9.0,
             runtime: 195,
@@ -466,7 +486,8 @@ export const db: Database = {
             tagline: 'Оставь свой страх на берегу.',
             overview:
                 'Отряд американских солдат отправляется в тыл врага, чтобы найти и вернуть домой одного рядового.',
-            posterUrl: 'https://picsum.photos/seed/movie34/300/450',
+            posterUrl:
+                'https://upload.wikimedia.org/wikipedia/ru/1/1c/%D0%9F%D0%BE%D1%81%D1%82%D0%B5%D1%80_%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%B0_%D0%A1%D0%BF%D0%B0%D1%81%D1%82%D0%B8_%D1%80%D1%8F%D0%B4%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE_%D0%A0%D0%B0%D0%B9%D0%B0%D0%BD%D0%B0.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled',
             year: 1998,
             rating: 8.6,
             runtime: 169,
@@ -479,7 +500,8 @@ export const db: Database = {
             title: 'Аватар',
             tagline: 'Одна жизнь меняет всё.',
             overview: 'Бывший морпех попадает на далёкую планету и оказывается между людьми и местным народом.',
-            posterUrl: 'https://picsum.photos/seed/movie35/300/450',
+            posterUrl:
+                'https://thumb.wikimedia.org/wikipedia/ru/thumb/4/4b/Avatar-2009.jpg/500px-Avatar-2009.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail',
             year: 2009,
             rating: 7.9,
             runtime: 162,
@@ -493,7 +515,8 @@ export const db: Database = {
             tagline: 'Каждый может изменить свою жизнь.',
             overview:
                 'Наёмный убийца берёт под защиту двенадцатилетнюю соседку, чья семья погибла от рук коррумпированных полицейских.',
-            posterUrl: 'https://picsum.photos/seed/movie36/300/450',
+            posterUrl:
+                'https://upload.wikimedia.org/wikipedia/ru/e/e1/L%C3%A9on_poster.JPG?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled',
             year: 1994,
             rating: 8.5,
             runtime: 110,
